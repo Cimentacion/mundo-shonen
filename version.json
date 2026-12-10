@@ -1,1 +1,6 @@
-{"codigo": 237, "nombre": "1.70.14", "apk": "MundoShonen.apk", "notas": "Golpes por zonas: según dónde te dan te retuerces del hombro, te doblas del estómago, te encoges del costado, se te va la cara con un gancho o hincas la rodilla si te dan en la pierna. Las ráfagas te zarandean de un lado a otro."}
+{
+ "codigo": 238,
+ "nombre": "1.70.15",
+ "apk": "MundoShonen.apk",
+ "notas": "Los personajes ya no flotan: los pies pisan su punto de suelo y no se meten en los muros. Personajes más grandes y con más píxeles. Deslizador de zoom de la cámara. Ajustes rehecha por secciones y la partida nueva pasa a Ajustes."
+}
