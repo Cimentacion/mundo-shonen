@@ -1,6 +1,6 @@
 {
- "codigo": 240,
- "nombre": "1.70.17",
+ "codigo": 241,
+ "nombre": "1.70.18",
  "apk": "MundoShonen.apk",
- "notas": "Han Mu-gyeol, la Mano Blanca, pelea con sus técnicas (doble espiritual, rayo de la muerte múltiple y medusas). Samuráis que esquivan muros y pelean delante de ti. Edificios del palacio que se rompen: puertas que salen volando, columnas que se parten y a la tercera se viene abajo. La gente del palacio vive por horas (trabaja, come y duerme) y huye si rompes algo. Los lanceros de la guardia lanzan una cadena espectral que te echa del palacio si tienes menos ki que ellos."
+ "notas": "Cargar ki con aura de llamas estilo Dragon Ball (como la de Gaurak) que llega hasta los pies. Volando ya se ve tu personaje. Tirachinas con animación propia (tensar y soltar). Al pararte te quedas con los pies juntos y el andar es más fluido. Sin foto en el HUD y nueva barra azul de experiencia. El deseo de barras de ki extra funciona, la lente de ki muestra la cifra exacta y el texto de derrota cabe en pantalla. Siempre hay 100 fragmentos: quien te derrota se queda los tuyos y crece, y los portadores se matan entre ellos para robárselos. Ya no se pide actualizar a la misma versión. Los maestros no repiten mensajes. No puedes moverte tirado en el suelo."
 }
