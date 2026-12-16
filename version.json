@@ -1,6 +1,6 @@
 {
- "codigo": 243,
- "nombre": "1.70.20",
+ "codigo": 244,
+ "nombre": "1.70.21",
  "apk": "MundoShonen.apk",
- "notas": "Las armas cuelgan con la hoja hacia abajo cuando estás tranquilo (ya no salen en horizontal ni cambian de posición al andar a toques). Con dos armas, al guardarlas se guardan las dos, cruzadas a la espalda."
+ "notas": "Cuevas: los muros ya no desaparecen al acercarte. La salida es un haz de luz que cae al suelo: pisa la mancha de luz para salir. Las entradas son un arco oscuro en la montaña. Los cofres son ahora 3D, con su madera y herrajes dorados, y la tapa se abre de golpe mostrando el oro."
 }
