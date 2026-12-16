@@ -1,6 +1,6 @@
 {
- "codigo": 242,
- "nombre": "1.70.19",
+ "codigo": 243,
+ "nombre": "1.70.20",
  "apk": "MundoShonen.apk",
- "notas": "Al correr con un arma en cada mano ya no subes y bajas los brazos a lo loco: las dos armas van colgando con la hoja hacia abajo. Pasos más estables entre andar, correr y pararse, y el arma ya no se guarda y se saca en bucle."
+ "notas": "Las armas cuelgan con la hoja hacia abajo cuando estás tranquilo (ya no salen en horizontal ni cambian de posición al andar a toques). Con dos armas, al guardarlas se guardan las dos, cruzadas a la espalda."
 }
