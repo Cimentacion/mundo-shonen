@@ -1,6 +1,6 @@
 {
- "codigo": 244,
- "nombre": "1.70.21",
- "apk": "MundoShonen.apk",
- "notas": "Cuevas: los muros ya no desaparecen al acercarte. La salida es un haz de luz que cae al suelo: pisa la mancha de luz para salir. Las entradas son un arco oscuro en la montaña. Los cofres son ahora 3D, con su madera y herrajes dorados, y la tapa se abre de golpe mostrando el oro."
+  "codigo": 245,
+  "nombre": "1.70.22",
+  "apk": "MundoShonen.apk",
+  "notas": "Mapa nuevo estilo carta antigua: toca el mapa y se abre a pantalla completa con tus Quests (encargos y rumores) en círculos; preguntando en posadas y granjas se cierran. Mercado negro como tienda normal, con qué es cada cosa. Balsa de madera para cruzar el mar si comiste fruto. Coliseo demonio más duro y apuestas con tope. El botón de no atacar a no enemigos ya funciona (granjeros, ciudad demonio). Constelaciones: combos de 4-5 golpes, ondas al rematar, aturdimiento equilibrado y sin estrellas solapadas. La vida se rellena poco a poco."
 }
