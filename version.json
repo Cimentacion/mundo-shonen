@@ -1,6 +1,6 @@
 {
-  "codigo": 247,
-  "nombre": "1.70.24",
+  "codigo": 248,
+  "nombre": "1.70.25",
   "apk": "MundoShonen.apk",
-  "notas": "Con Absorción equipada llevas siempre la cola azul de Nhyra: se mece a tu espalda y te sigue con inercia; al usar Absorción sale disparada a por el enemigo."
+  "notas": "La barra de ki del deseo (y las de los samuráis y el Rey Demonio) ya funciona aunque tengas fruto: con la barra base al máximo aparece el cuadradito y la nueva barra se va abriendo desde casi nada mientras tienes el ki lleno. La barra de atrás se ve casi negra y lo abierto de la nueva en amarillo apagado, para que se note su límite."
 }
